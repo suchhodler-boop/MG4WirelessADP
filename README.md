@@ -4,6 +4,13 @@ A small Android 9 utility for compatible MG4 head units. Tap **Enable Wireless A
 
 Dark landscape interface, custom rounded popups, IPv4/IPv6 commands and copyable diagnostic details. No USB computer connection is needed for the enable workflow on supported firmware. The original APK has been reported working by the project owner; compatibility with other head-unit firmware is not guaranteed.
 
+## Supported firmware versions
+
+- **SWI165:** Tested and working.
+- **Other firmware versions:** Awaiting testing from other users with different firmware. Compatibility is not yet confirmed.
+
+If you test another firmware version, please report your firmware version and results in the repository's issues.
+
 ## Download and use
 
 [Download MG4-Wireless-ADB.apk](apk/MG4-Wireless-ADB.apk?raw=true)

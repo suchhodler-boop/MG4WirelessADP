@@ -4,10 +4,13 @@ A small Android 9 utility for compatible MG4 head units. Tap **Enable Wireless A
 
 Dark landscape interface, custom rounded popups, IPv4/IPv6 commands and copyable diagnostic details. No USB computer connection is needed for the enable workflow on supported firmware. The original APK has been reported working by the project owner; compatibility with other head-unit firmware is not guaranteed.
 
-## Supported firmware versions
+## Compatibility
 
-- **SWI165:** Tested and working.
-- **Other firmware versions:** Awaiting testing from other users with different firmware. Compatibility is not yet confirmed.
+| Firmware | Status | Notes |
+| --- | --- | --- |
+| SWI165 | Supported | Whole app tested and working on the project owner's MG4. Requires the matching platform-signed APK and system UID described below. |
+
+Other firmware versions remain unverified. Awaiting testing from other users with different firmware; omission from this table does not mean a firmware version is incompatible.
 
 If you test another firmware version, please report your firmware version and results in the repository's issues.
 
@@ -25,7 +28,7 @@ The app verifies a local TCP listener, not connectivity from your computer. Vehi
 
 **Safety:** Use only while parked. Enabling ADB changes USB gadget configuration and restarts the ADB daemon, which may interrupt Android Auto. ADB is powerful: authorise only trusted computers, avoid public networks, and disable ADB through the head unit's available controls when finished. This app does not provide a disable button. No root, system-partition writes or firewall changes are performed. There is no automatic boot service.
 
-## Compatibility and signing
+## Requirements and signing
 
 - Targets Android API 28 (Android 9); minimum API 23.
 - Package: `com.mg4.wirelessadb`, version 1.0.
